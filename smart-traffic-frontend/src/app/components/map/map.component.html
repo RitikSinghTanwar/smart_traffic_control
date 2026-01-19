@@ -1,0 +1,11 @@
+<div class="map-wrapper">
+  <div class="controls">
+    <button (click)="startSimulation()" [disabled]="isSimulating" class="btn-start">
+      {{ isSimulating ? 'Simulating...' : 'Start Ambulance Simulation' }}
+    </button>
+    <button (click)="stopSimulation()" [disabled]="!isSimulating" class="btn-stop">
+      Stop
+    </button>
+  </div>
+  <div #mapContainer class="map-container"></div>
+</div>
